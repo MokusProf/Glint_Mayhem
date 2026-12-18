@@ -1,0 +1,32 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		mavenCentral()
+		gradlePluginPortal()
+		maven {
+			url = "https://maven.kikugie.dev/releases"
+			name = "KikuGie Releases"
+		}
+	}
+}
+
+plugins {
+	id("dev.kikugie.stonecutter").version "0.9.8"
+	id("dev.kikugie.loom-back-compat") version "0.3"
+}
+
+stonecutter {
+	// Enable Groovy DSL, as Stonecutter uses Kotlin by default
+	kotlinController = false
+	centralScript = "build.gradle"
+
+	create(rootProject) {
+		versions '1.21.11', '26.1', '26.2', '26.3'
+	}
+}
+
+// Should match your modid
+rootProject.name = 'glint_mayhem'

@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "net.mokus.glint_mayhem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackMixin",
+    "accessor.RenderTypeFeatureRendererAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "BufferSourceMixin",
+    "LayerRenderStateMixin",
+    "accessor.BufferSourceAccessor",
+    "accessor.ItemStackRenderStateAccessor",
+    "accessor.LayerRenderStateAccessor",
+    "rendering.glint.EquipmentLayerRendererMixin",
+    "rendering.glint.ItemModelResolverMixin",
+    "rendering.glint.ItemRendererMixin",
+    "rendering.glint.ShieldSpecialRendererMixin",
+    "rendering.glint.TridentSpecialRendererMixin"
+  ]
+}

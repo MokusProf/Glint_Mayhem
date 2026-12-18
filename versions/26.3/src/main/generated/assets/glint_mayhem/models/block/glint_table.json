@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "glint_mayhem:block/glint_table_bottom",
+    "east": "glint_mayhem:block/glint_table_side",
+    "north": "glint_mayhem:block/glint_table_side",
+    "particle": "glint_mayhem:block/glint_table_top",
+    "south": "glint_mayhem:block/glint_table_side",
+    "up": "glint_mayhem:block/glint_table_top",
+    "west": "glint_mayhem:block/glint_table_side"
+  }
+}
